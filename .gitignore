@@ -1,0 +1,7 @@
+logs/
+__pycache__/
+dags/__pycache__/
+dags/operators/__pycache__/
+*.pyc
+*.pyo
+*.pyd
